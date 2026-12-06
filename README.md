@@ -1,7 +1,7 @@
 # 👋 Benvenuto sulla mia pagina GitHub!
  
-Mi presento,sono **Pietro**,specialista cloud con 4 anni di esperienza sui sistemi Cloud. 
-
+Ciao, sono *Pietro* 👋 Consulente SAP con oltre 4 anni di esperienza su SAP Basis, SAP BTP e integrazione (CPI, PI/PO).
+Qui raccolgo i miei progetti su SAP e cloud: AWS, Terraform, Kubernetes e Docker.
 ---
 
 ### 🛠️ Le mie conoscenze:
