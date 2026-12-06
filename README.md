@@ -1,6 +1,6 @@
-# 👋 Benvenuto sulla mia pagina GitHub!
+# Benvenuto sulla mia pagina GitHub! 👋
 
-Ciao, sono Pietro 👋 Consulente SAP con oltre 4 anni di esperienza su SAP Basis, SAP BTP e integrazione (CPI - PI/PO). 
+Ciao, sono Pietro, consulente SAP con oltre 4 anni di esperienza su SAP Basis, SAP BTP e integrazione (CPI - PI/PO). 
 Qui raccolgo i miei progetti su SAP e cloud AWS.
 ---
 
