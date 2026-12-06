@@ -9,7 +9,6 @@ Qui raccolgo i miei progetti su SAP e cloud AWS.
 <!-- Blocchetti colorati (shields.io) -->
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Aruba](https://img.shields.io/badge/Aruba-232F3E?style=for-the-badge&logo=Aruba&logoColor=white)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -20,6 +19,7 @@ Qui raccolgo i miei progetti su SAP e cloud AWS.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![OpenVPN](https://img.shields.io/badge/OpenVPN-232F3E?style=for-the-badge&logo=OpenVPN&logoColor=white)
+![Aruba](https://img.shields.io/badge/Aruba-232F3E?style=for-the-badge&logo=Aruba&logoColor=white)
 
 ---
 
